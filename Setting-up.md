@@ -12,15 +12,18 @@ Follow the steps below to setup the Pi with Raspbian OS
 
 4. Open Terminal
 
-5.       Run: sudo apt-get update
+5. Run the following commands in the terminal one after the other: 
+1.       sudo apt-get update
 
-6.       Run: sudo apt-get upgrade
+2.       sudo apt-get upgrade
 
-7.       Run: sudo raspi-config
+3.       sudo raspi-config
 
-8.       Press 1: Change password
+Follow the on-screen instructions and select the commands to finish the Raspberry Pi setup
 
-9.       Press 5: Interface Options
+6. Press 1: To Change the password
+
+7. Press 5: Interface Options
 
 10.   Press P2: Enable SSH
 
