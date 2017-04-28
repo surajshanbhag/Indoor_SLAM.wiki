@@ -29,23 +29,23 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 9. Press 5: Interface Options
 
-12. Press P5: Enable I2C
+10. Press P5: Enable I2C
 
-13. Press 4: Localization Options
+11. Press 4: Localization Options
 
-14. Press I2: Change Time Zone
+12. Press I2: Change Time Zone
 
-15. Select: US, Eastern
+13. Select: US, Eastern
 
-16. Press 7: Advances Options
+14. Press 7: Advances Options
 
-17. Press A1: Expand Filesystem
+15. Press A1: Expand Filesystem
 
-18. Select Yes
+16. Select Yes
 
-19. Select Finish
+17. Select Finish
 
-20. Yes to reboot
+29. Yes to reboot
 
 Install ROS Kinetic:
 1.       Open Terminal:
