@@ -21,7 +21,7 @@ Follow the steps below to setup the Pi with Raspbian OS
 
 Follow the on-screen instructions and select the commands to finish the Raspberry Pi setup
 
-6. Press 1: To Change the password
+6. Press 1: Change the password
 
 7. Press 5: Interface Options
 
@@ -37,15 +37,15 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 13. Select: US, Eastern
 
-14. Press 7: Advances Options
+14. Press 7: Advanced Options
 
 15. Press A1: Expand Filesystem
 
-16. Select Yes
+16. Select Yes when prompted
 
 17. Select Finish
 
-29. Yes to reboot
+29. Select Yes to reboot
 
 Install ROS Kinetic:
 1.       Open Terminal:
