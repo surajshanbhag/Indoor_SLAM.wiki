@@ -1,6 +1,6 @@
 This page will provide the steps to setup the Raspberry Pi and the PC for implementing Indoor SLAM.
 
-Setting up Raspberry Pi 3:
+**Setting up Raspberry Pi 3:**
 
 Follow the steps below to setup the Pi with Raspbian OS 
 
@@ -47,7 +47,7 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 18. Select Yes to reboot
 
-Installing ROS Kinetic on Raspberry Pi with Raspbian:
+**Installing ROS Kinetic on Raspberry Pi with Raspbian:**
 
 1. Open Terminal and type:
 1.     sudo dd if=/dev/zero of=/swap.file bs=1M count=1024
@@ -73,3 +73,5 @@ Installing ROS Kinetic on Raspberry Pi with Raspbian:
 8. Click on install ROS kinetic
 
 9. Follow the instructions provided in the link.
+
+**Setting up PC**
