@@ -45,24 +45,26 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 17. Select Finish
 
-29. Select Yes to reboot
+18. Select Yes to reboot
 
-Install ROS Kinetic:
-1.       Open Terminal:
+Installing ROS Kinetic on Raspberry Pi with Raspbian:
 
-2.       Type: sudo dd if=/dev/zero of=/swap.file bs=1M count=1024
+1. Open Terminal:
 
-3.       Confirm file is created by typing: ls /
+2. Type: 
+1.     sudo dd if=/dev/zero of=/swap.file bs=1M count=1024
 
-4.       You should see swap.file
+3. Confirm if the file is created by typing: 
+1.     ls /
 
-5.       Type: sudo chmod 600 /swap.file
+4. You should see a swap.file
 
-6.       Type: sudo mkswap /swap.file
+5. Type the following commands in the terminal: 
 
-7.       Type: sudo swapon /swap.file
-
-8.       Type: free –h
+1.     sudo chmod 600 /swap.file
+2.     sudo mkswap /swap.file
+3.     sudo swapon /swap.file
+4.     free –h
 
 9.       Confirm that swap.file appears as 1.1Gb
 
