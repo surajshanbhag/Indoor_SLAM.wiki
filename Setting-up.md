@@ -49,29 +49,27 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 Installing ROS Kinetic on Raspberry Pi with Raspbian:
 
-1. Open Terminal:
-
-2. Type: 
+1. Open Terminal and type:
 1.     sudo dd if=/dev/zero of=/swap.file bs=1M count=1024
 
-3. Confirm if the file is created by typing: 
+2. Confirm if the file is created by typing: 
 1.     ls /
 
-4. You should see a swap.file
+3. You should see a swap.file
 
-5. Type the following commands in the terminal: 
+4. Type the following commands in the terminal: 
 
 1.     sudo chmod 600 /swap.file
 2.     sudo mkswap /swap.file
 3.     sudo swapon /swap.file
 4.     free –h
 
-6. Confirm that swap.file appears as 1.1Gb
+5. Confirm that swap.file appears as 1.1Gb
 
-7. Open Internet browser
+6. Open Internet browser
 
-8. Goto: http://wiki.ros.org/ROSberryPi
+7. Goto: http://wiki.ros.org/ROSberryPi
 
-9. Click on install ROS kinetic
+8. Click on install ROS kinetic
 
-10. Follow the instructions provided in the link.
+9. Follow the instructions provided in the link.
