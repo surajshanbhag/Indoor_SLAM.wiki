@@ -105,14 +105,17 @@ contains all extensive documentation and few demos to get familiar with RTABMAP.
 **Starting INDOOR_SLAM**
 
 1. Clone the INDOOR_SLAM git repository into the source folder of catkin workspace. For example:
+
 1.     cd ~/catkin_ws/src
 2.     git clone https://github.com/surajshanbhag/Indoor_SLAM.git
 
 2. Source the catkin workspace by 
+
 1.     cd ..
 2.     source catkin_ws
 
 3. Source catkin devel folder
+
 1.     source ~/catkin_ws/devel/setup.bash
 
 
