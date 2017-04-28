@@ -49,33 +49,6 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 18. Select Yes to reboot
 
-**Installing ROS Kinetic on Raspberry Pi with Raspbian:**
-
-1. Open Terminal and type:
-1.     sudo dd if=/dev/zero of=/swap.file bs=1M count=1024
-
-2. Confirm if the file is created by typing: 
-1.     ls /
-
-3. You should see a swap.file
-
-4. Type the following commands in the terminal: 
-
-1.     sudo chmod 600 /swap.file
-2.     sudo mkswap /swap.file
-3.     sudo swapon /swap.file
-4.     free –h
-
-5. Confirm that swap.file appears as 1.1Gb
-
-6. Open Internet browser
-
-7. Goto: http://wiki.ros.org/ROSberryPi
-
-8. Click on install ROS kinetic
-
-9. Follow the instructions provided in the link.
-
 **Setting up PC**
 
 Installing Screen:
@@ -106,17 +79,17 @@ contains all extensive documentation and few demos to get familiar with RTABMAP.
 
 1. Clone the INDOOR_SLAM git repository into the source folder of catkin workspace. For example:
 
- 1.     cd ~/catkin_ws/src
- 2.     git clone https://github.com/surajshanbhag/Indoor_SLAM.git
+-      cd ~/catkin_ws/src
+-      git clone https://github.com/surajshanbhag/Indoor_SLAM.git
 
 2. Source the catkin workspace by 
 
- 1.     cd ..
- 2.     source catkin_ws
+-     cd ..
+-     source catkin_ws
 
 3. Source catkin devel folder
 
- 1.     source ~/catkin_ws/devel/setup.bash
+-     source ~/catkin_ws/devel/setup.bash
 
 
 
