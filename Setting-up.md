@@ -75,3 +75,6 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 9. Follow the instructions provided in the link.
 
 **Setting up PC**
+Installing ROS:
+1. Go to http://wiki.ros.org/kinetic/Installation/Ubuntu 
+and follow the instructions given to install ROS Kinetic and explore the tutorials.
