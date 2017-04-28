@@ -82,10 +82,17 @@ Installing ROS:
 and follow the instructions given to install ROS Kinetic and follow the tutorials to setup a catkin workspace and other essentials.
 
 
-Installing ORB-SLAM2
+Installing ORB-SLAM2:
 
 1. Go to https://github.com/raulmur/ORB_SLAM2
 , the git repository and follow the instructions for installing ORB_SLAM2.
 
+Installing RTABMAP:
+
+1. Go to https://github.com/introlab/rtabmap_ros#rtabmap_ros
+and follow the commands to install RTABMAP on ROS Kinetic.
+
+2. The link http://wiki.ros.org/rtabmap_ros
+contains all extensive documentation and few demos to get familiar with RTABMAP.
 
 
