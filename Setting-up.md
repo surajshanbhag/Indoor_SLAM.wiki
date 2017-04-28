@@ -17,7 +17,9 @@ Follow the steps below to setup the Pi with Raspbian OS
 
 2.     sudo apt-get upgrade
 
-3.     sudo raspi-config
+3.     sudo apt-get install screen
+
+4.     sudo raspi-config
 
 Follow the on-screen instructions and select the commands to finish the Raspberry Pi setup
 
@@ -75,6 +77,10 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 9. Follow the instructions provided in the link.
 
 **Setting up PC**
+
+Install Screen:
+1. Run the following command in the terminal to install screen on Ubuntu
+1.     sudo apt-get install screen
 
 Installing ROS:
 
