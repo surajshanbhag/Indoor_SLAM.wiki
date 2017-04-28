@@ -35,7 +35,7 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 12. Press I2: Change Time Zone
 
-13. Select: US, Eastern
+13. Select: Appropriate Time zone
 
 14. Press 7: Advanced Options
 
@@ -66,12 +66,12 @@ Installing ROS Kinetic on Raspberry Pi with Raspbian:
 3.     sudo swapon /swap.file
 4.     free –h
 
-9.       Confirm that swap.file appears as 1.1Gb
+6. Confirm that swap.file appears as 1.1Gb
 
-10.   Open Internet browser
+7. Open Internet browser
 
-11.   Goto: http://wiki.ros.org/ROSberryPi
+8. Goto: http://wiki.ros.org/ROSberryPi
 
-12.   Click on install ROS kinetic
+9. Click on install ROS kinetic
 
-13.   Follow the instructions 
+10. Follow the instructions provided in the link.
