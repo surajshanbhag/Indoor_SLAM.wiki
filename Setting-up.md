@@ -77,4 +77,8 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 **Setting up PC**
 Installing ROS:
 1. Go to http://wiki.ros.org/kinetic/Installation/Ubuntu 
-and follow the instructions given to install ROS Kinetic and explore the tutorials.
+and follow the instructions given to install ROS Kinetic and follow the tutorials to setup a catkin workspace and other essentials.
+Installing ORB-SLAM2
+1. Go to https://github.com/raulmur/ORB_SLAM2
+, the git repository and follow the instructions for installing ORB_SLAM2.
+
