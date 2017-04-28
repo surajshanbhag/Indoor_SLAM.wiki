@@ -13,11 +13,11 @@ Follow the steps below to setup the Pi with Raspbian OS
 4. Open Terminal
 
 5. Run the following commands in the terminal one after the other: 
-1.       sudo apt-get update
+1.     sudo apt-get update
 
-2.       sudo apt-get upgrade
+2.     sudo apt-get upgrade
 
-3.       sudo raspi-config
+3.     sudo raspi-config
 
 Follow the on-screen instructions and select the commands to finish the Raspberry Pi setup
 
@@ -25,27 +25,27 @@ Follow the on-screen instructions and select the commands to finish the Raspberr
 
 7. Press 5: Interface Options
 
-10.   Press P2: Enable SSH
+8. Press P2: Enable SSH
 
-11.   Press 5: Interface Options
+9. Press 5: Interface Options
 
-12.   Press P5: Enable I2C
+12. Press P5: Enable I2C
 
-13.   Press 4: Localization Options
+13. Press 4: Localization Options
 
-14.   Press I2: Change Time Zone
+14. Press I2: Change Time Zone
 
-15.   Select: US, Eastern
+15. Select: US, Eastern
 
-16.   Press 7: Advances Options
+16. Press 7: Advances Options
 
-17.   Press A1: Expand Filesystem
+17. Press A1: Expand Filesystem
 
-18.   Select Yes
+18. Select Yes
 
-19.   Select Finish
+19. Select Finish
 
-20.   Yes to reboot
+20. Yes to reboot
 
 Install ROS Kinetic:
 1.       Open Terminal:
