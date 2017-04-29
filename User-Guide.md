@@ -77,7 +77,7 @@ Please Check the ORBSLAM2 ROS setup before proceeding
 This executes ORBSLAM to the default settings including the rectification parameters. The calibration details are available in `left.yaml `and `right.yaml`
 
 
-### **Running RTAB**
+###**Running RTAB**
 
 1.On the PI Navigate to `Indoor_SLAM/src/auto_scripts/pi `folder and execute` run.sh `(starts both motors and streamer)
 
