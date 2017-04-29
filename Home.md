@@ -3,7 +3,7 @@ Welcome to the Indoor_SLAM wiki!
 
 This page will go briefly go through the INDOOR_SLAM and its requirements.
 
-# **Software:**
+# **Software**
 
 **Required:**
 
@@ -45,7 +45,8 @@ Terminator https://apps.ubuntu.com/cat/applications/precise/terminator/
 
 Adafruit 16-Channel PWM / Servo HAT  https://www.adafruit.com/product/2327
 
-2 Continuous Servo Motors - Hitech Multiplex http://hitecrcd.com/products/servos/sport-servos/analog-sport-servos/hs-
+2 Continuous Servo Motors - Hitech Multiplex 
+http://hitecrcd.com/products/servos/sport-servos/analog-sport-servos/hs-
 645mg-high-torque-metal-gear-servo/product
 
 Analog to Digital Converter - Texas Instruments ADC0831-N Single Differential Input PDIP Package 
@@ -53,7 +54,7 @@ http://www.mouser.com/ProductDetail/Texas-Instruments/ADC0831CCN-NOPB/?qs=sGAEpi
 
 2 voltage varying optical encoders - Inhouse
 
-1 Power Bank for powering Raspberry Pi 3  http://www.mi.com/en/pb10400/ (Any power bank with 2A output and sufficiently high capacity)
+1 Power Bank for powering Raspberry Pi 3(Any power bank with 2A output and sufficiently high capacity) http://www.mi.com/en/pb10400/
 
 1 Battery Pack for Motors: 4 AA rechargeable batteries http://www.energizer.com/batteries/energizer-rechargeable-batteries
 
