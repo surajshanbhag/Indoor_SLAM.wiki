@@ -3,7 +3,7 @@ This page will provide steps on using this git repository and running INDOOR_SLA
 This page is a User guide to run all the software.
 
 **NOTE**: use `chmod +x <script> `to update execute permissions for each script before executing the scripts mentioned
-
+#**Setting up:**
 1.Follow the instructions and setup your RP3 and Laptop.
 
 2.First connect The Left side camera to the RPI3
@@ -77,7 +77,7 @@ Please Check the ORBSLAM2 ROS setup before proceeding
 This executes ORBSLAM to the default settings including the rectification parameters. The calibration details are available in `left.yaml `and `right.yaml`
 
 
-###**Running RTAB**
+### **Running RTAB**
 
 1.On the PI Navigate to `Indoor_SLAM/src/auto_scripts/pi `folder and execute` run.sh `(starts both motors and streamer)
 
