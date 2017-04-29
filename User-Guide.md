@@ -37,7 +37,7 @@ This page is a User guide to run all the software.
 13.To shut down all processes use the below command on both pi and laptop
 -     $ pkill screen  
 
-**## Motor Encoder Setup**
+**Motor Encoder Setup**
 
 1.Follow the instructions and setup the hardware and turn on the power to encoders and motor
 
@@ -59,7 +59,7 @@ This page is a User guide to run all the software.
 
 10.Please ensure that the Camera setup and Motor setup were successful before proceeding.
 
-**### Running ORBSLAM**
+**Running ORBSLAM**
 
 
 Please Check the ORBSLAM2 ROS setup before proceeding
@@ -77,7 +77,7 @@ Please Check the ORBSLAM2 ROS setup before proceeding
 This executes ORBSLAM to the default settings including the rectification parameters. The calibration details are available in `left.yaml `and `right.yaml`
 
 
-**####Running RTAB**
+**Running RTAB**
 
 1.On the PI Navigate to `Indoor_SLAM/src/auto_scripts/pi `folder and execute` run.sh `(starts both motors and streamer)
 
