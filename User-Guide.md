@@ -14,7 +14,7 @@ This page is a User guide to run all the software.
 
 5.Wait for 20s for it to initialize
 
-6.The Laptop IP is assumed to be 10.42.0.1. In case the IP is different change the IP (10.42.0.1) in the following files to the IP of your PC
+6.The Laptop IP is assumed to be `10.42.0.1`. In case the IP is different change the IP (10.42.0.1) in the following files to the IP of your PC
 
 -     Indoor_SLAM/src/auto_scripts/pi/scripts/start_left.sh
 -     Indoor_SLAM/src/auto_scripts/pi/scripts/start_right.sh
@@ -27,12 +27,12 @@ This page is a User guide to run all the software.
 
 9.On the laptop navigate toIndoor_SLAM/src/auto_scripts/pc/ folder and execute run_receiver.sh
 
-10.On a new command line start rqt by typing 
+10.On a new command line start` rqt` by typing 
 -     rqt
 
 11.Add 2 image_view plug-ins to view the camera feed. Find it in Plugins Menu -> Visualization -> Image View
 
-12.Select `/camera/left/image_raw` on one and `/camera/right/image_raw` on the other image_view dialogue box. The feed should now be visible and should be similar to the screenshot shown below.
+12.Select `/camera/left/image_raw` on one and `/camera/right/image_raw` on the other `image_view` dialogue box. The feed should now be visible and should be similar to the screenshot shown below.
 
 13.To shut down all processes use the below command on both pi and laptop
 -     $ pkill screen  
