@@ -3,7 +3,9 @@ This page will provide steps on using this git repository and running INDOOR_SLA
 This page is a User guide to run all the software.
 
 **NOTE**: use `chmod +x <script> `to update execute permissions for each script before executing the scripts mentioned
+
 #**Setting up:**
+
 1.Follow the instructions and setup your RP3 and Laptop.
 
 2.First connect The Left side camera to the RPI3
