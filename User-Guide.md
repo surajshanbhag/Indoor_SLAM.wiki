@@ -4,7 +4,7 @@ This page is a User guide to run all the software.
 
 **NOTE**: use `chmod +x <script> `to update execute permissions for each script before executing the scripts mentioned
 
-#**Setting up:**
+# **Setting up:**
 
 1.Follow the instructions and setup your RP3 and Laptop.
 
