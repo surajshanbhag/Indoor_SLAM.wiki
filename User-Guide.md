@@ -2,7 +2,7 @@ This page will provide steps on using this git repository and running INDOOR_SLA
 
 This page is a User guide to run all the software.
 
-**NOTE**: use chmod +x <script> to update execute permissions for each script before executing the scripts mentioned
+**NOTE**: use `chmod +x <script> `to update execute permissions for each script before executing the scripts mentioned
 
 1.Follow the instructions and setup your RP3 and Laptop.
 
@@ -34,6 +34,5 @@ This page is a User guide to run all the software.
 
 12.Select `/camera/left/image_raw` on one and `/camera/right/image_raw` on the other image_view dialogue box. The feed should now be visible and should be similar to the screenshot shown below.
 
-13.To shut down all processes run >>
+13.To shut down all processes use the below command on both pi and laptop
 -     $ pkill screen  
-in command line on both pi and laptop
