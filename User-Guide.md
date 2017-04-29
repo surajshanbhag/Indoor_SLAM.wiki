@@ -36,4 +36,49 @@ This page is a User guide to run all the software.
 
 13.To shut down all processes use the below command on both pi and laptop
 -     $ pkill screen  
-![](file:///C:/Users/abhis/Downloads/Indoor_SLAM-master/Indoor_SLAM-master/doc/Images/stereo_view.png)
+
+**## Motor Encoder Setup**
+
+1.Follow the instructions and setup the hardware and turn on the power to encoders and motor
+
+2.On the PI navigate to `Indoor_SLAM/src/auto_scripts/pi` folder and execute `run_motor.sh`
+
+3.On the PC connect the Microsoft XBOX 360 controller
+
+4.On the PC navigate to Indoor_SLAM/src/auto_scripts/pc folder and execute run_motor.sh
+
+5.Use the joy stick to navigate. ( try pressing A if joystick does not respond)
+
+6.Move to RVIZ window
+
+7.In the RVIZ GUI choose the fixed frame as 'odom'
+
+8.Add a display of type 'Robot Model'. the model of the robot matching the model we created should appear in the window. To know more about this please check hardware description.
+
+9.When the robot moves in the real world, the robot model in the RVIZ should move by approximately the same amount. This is the base localization used for mapping.
+
+10.Please ensure that the Camera setup and Motor setup were successful before proceeding.
+
+**### Running ORBSLAM**
+
+
+Please Check the ORBSLAM2 ROS setup before proceeding
+
+1.On the PI Navigate to `Indoor_SLAM/src/auto_scripts/pi `folder and execute `run.sh` (starts both motors and streamer)
+
+2.On the PC Navigate to `Indoor_SLAM/src/auto_scripts/pc` folder and execute `run_base.sh`
+
+3.navigate to ORBSLAM2 directory
+
+3.execute 
+-     rosrun ORB_SLAM2 Stereo Vocabulary/ORBvoc.txt Examples/Stereo/EuRoC.yaml true
+
+
+This executes ORBSLAM to the default settings including the rectification parameters. The calibration details are available in `left.yaml `and `right.yaml`
+
+
+**####Running RTAB**
+
+1.On the PI Navigate to `Indoor_SLAM/src/auto_scripts/pi `folder and execute` run.sh `(starts both motors and streamer)
+
+2.On the PC Navigate to `Indoor_SLAM/src/auto_scripts/pc` folder and execute `run.sh`
