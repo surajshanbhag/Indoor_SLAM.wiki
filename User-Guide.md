@@ -36,3 +36,4 @@ This page is a User guide to run all the software.
 
 13.To shut down all processes use the below command on both pi and laptop
 -     $ pkill screen  
+![](file:///C:/Users/abhis/Downloads/Indoor_SLAM-master/Indoor_SLAM-master/doc/Images/stereo_view.png)
