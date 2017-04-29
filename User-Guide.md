@@ -1,0 +1,1 @@
+This page will provide steps on using this git repository and running INDOOR_SLAM for the robot described in the Hardware section.
