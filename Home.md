@@ -46,8 +46,7 @@ Terminator https://apps.ubuntu.com/cat/applications/precise/terminator/
 Adafruit 16-Channel PWM / Servo HAT  https://www.adafruit.com/product/2327
 
 2 Continuous Servo Motors - Hitech Multiplex 
-http://hitecrcd.com/products/servos/sport-servos/analog-sport-servos/hs-
-645mg-high-torque-metal-gear-servo/product
+http://hitecrcd.com/products/servos/sport-servos/analog-sport-servos/hs-645mg-high-torque-metal-gear-servo/product
 
 Analog to Digital Converter - Texas Instruments ADC0831-N Single Differential Input PDIP Package 
 http://www.mouser.com/ProductDetail/Texas-Instruments/ADC0831CCN-NOPB/?qs=sGAEpiMZZMvTvDTV69d2QmTpGOaZbimbYnyyueWBKaQ%3d
@@ -59,4 +58,5 @@ http://www.mouser.com/ProductDetail/Texas-Instruments/ADC0831CCN-NOPB/?qs=sGAEpi
 1 Battery Pack for Motors: 4 AA rechargeable batteries http://www.energizer.com/batteries/energizer-rechargeable-batteries
 
 **Recommendations:**
+
 Laptop or Desktop: At Least 16GB RAM, Core i7 HQ Processor, 400 GB partition for Ubuntu 16.04
